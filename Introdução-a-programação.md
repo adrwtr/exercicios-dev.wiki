@@ -1,6 +1,10 @@
-Problema:
+1) Escrevendo na tela
 
-Input format:
-Output Format:
-Exemplo de input:
-Exemplo de Output:
+* Problema:
+Escreva um programa que imprima na tela as seguintes frases:
+
+"Olá mundo"
+"Iniciando na programação"
+
+2) 
+

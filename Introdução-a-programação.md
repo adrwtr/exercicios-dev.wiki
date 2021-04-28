@@ -16,7 +16,7 @@ Conhecimento básico de programação
 ***
 
 
-**2) Loop e condição
+**2) Loop e condição**
 
 * Problema:
 Escreva um programa que imprime na tela os números de 1 a 30 exceto os números múltiplos de 3.
@@ -26,3 +26,39 @@ Muito Fácil
 
 * Objetivo
 Conhecimento básico de programação
+
+***
+
+
+**3) Loop e condição**
+
+* Problema:
+Escreva um programa que imprime a tabuada dos números de 3 a 5
+
+* Dificuldade:
+Muito Fácil
+
+* Objetivo
+Conhecimento básico de programação
+
+
+***
+
+
+**3) Desenho da Árvore**
+
+* Problema:
+Escreva um programa que desenhe uma piraide de asteriscos (*). 
+A saida do seu programa deve seguir o padrao abaixo:
+
+`  *
+  ***
+ *****
+*******`
+
+* Dificuldade:
+Média
+
+* Objetivo
+- Lógica de programação
+- Compreensão do problema e dissolução em partes menores

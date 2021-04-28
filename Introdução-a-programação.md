@@ -48,7 +48,7 @@ Conhecimento básico de programação
 **4) Desenho da Árvore**
 
 * Problema:
-Escreva um programa que desenhe uma piraide de asteriscos (#). 
+Escreva um programa que desenhe uma piraide de asteriscos (X). 
 A saida do seu programa deve seguir o padrao abaixo:
 
 ![](https://github.com/adrwtr/exercicios-dev/blob/main/resource/arvore%20x.png)
@@ -59,3 +59,7 @@ Média
 * Objetivo
 - Lógica de programação
 - Compreensão do problema e dissolução em partes menores
+
+* Dica
+- Necessário contar os espaços e como as estrelas crescem
+- Necessário criar variável de controle

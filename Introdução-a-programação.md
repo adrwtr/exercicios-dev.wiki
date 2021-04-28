@@ -5,7 +5,10 @@
 Escreva um programa que imprima na tela as seguintes frases:
 
 "Olá mundo"
+
 "Iniciando na programação"
+
+
 
 * Dificuldade:
 
@@ -58,8 +61,8 @@ Conhecimento básico de programação
 
 * Problema:
 
-Escreva um programa que desenhe uma piraide de asteriscos (X). 
-A saida do seu programa deve seguir o padrao abaixo:
+Escreva um programa que desenhe uma pirâmide de asteriscos (X). 
+A saída do seu programa deve seguir o padrão abaixo:
 
 ![](https://github.com/adrwtr/exercicios-dev/blob/main/resource/arvore%20x.png)
 
@@ -70,9 +73,63 @@ Média
 * Objetivo:
 
 Lógica de programação
+
 Compreensão do problema e dissolução em partes menores
 
 * Dica:
 
-Necessário contar os espaços e como as estrelas crescem
-Necessário criar variável de controle
+1. Necessário contar os espaços e como as estrelas crescem
+2. Necessário criar variável de controle
+
+
+***
+
+
+**5) Fibonacci**
+
+* Problema:
+
+Escreva uma função que resolva o calculo fibonacci.
+
+A chamada da função deve ser algo como  `imprimir fibonacci(5)`
+
+* Dificuldade:
+
+Fácil
+
+* Objetivo:
+
+Compreender recursão
+
+Problemas matemáticos
+
+
+
+
+***
+
+
+**6) Escrever a função Power**
+
+* Problema:
+
+Escreva uma função que resolva a potenciação matemática. A sua função não deve usar funções pré-existentes na linguagem. 
+
+Exemplo:23 = 2 x 2 x 2 = 4 x 2 = 8
+
+Sendo,
+
+2: Base
+
+3: Expoente
+
+8: Potência (resultado do produto)
+
+
+* Dificuldade:
+
+Fácil
+
+* Objetivo:
+
+Problemas matemáticos

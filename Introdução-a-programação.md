@@ -57,9 +57,9 @@ A saida do seu programa deve seguir o padrao abaixo:
 Média
 
 * Objetivo
-- Lógica de programação
-- Compreensão do problema e dissolução em partes menores
+Lógica de programação
+Compreensão do problema e dissolução em partes menores
 
 * Dica
-- Necessário contar os espaços e como as estrelas crescem
-- Necessário criar variável de controle
+Necessário contar os espaços e como as estrelas crescem
+Necessário criar variável de controle

@@ -26,7 +26,7 @@ Compreender recursão
 
 Escreva uma função que resolva a potenciação matemática. A sua função não deve usar funções pré-existentes na linguagem. 
 
-Exemplo: 23 = 2 x 2 x 2 = 4 x 2 = 8
+Exemplo (2 elevado a 3): 2^3 = 2 x 2 x 2 = 4 x 2 = 8
 
 Sendo,
 

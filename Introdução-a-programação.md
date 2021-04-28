@@ -51,10 +51,7 @@ Conhecimento básico de programação
 Escreva um programa que desenhe uma piraide de asteriscos (#). 
 A saida do seu programa deve seguir o padrao abaixo:
 
-`   x 
-  xxx
- xxxxx
-xxxxxxx`
+![](https://github.com/adrwtr/exercicios-dev/blob/main/resource/arvore%20x.png)
 
 * Dificuldade:
 Média

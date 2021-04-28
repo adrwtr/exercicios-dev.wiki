@@ -1,15 +1,18 @@
 **1) Escrevendo na tela**
 
 * Problema:
+
 Escreva um programa que imprima na tela as seguintes frases:
 
 "Olá mundo"
 "Iniciando na programação"
 
 * Dificuldade:
+
 Muito Fácil
 
-* Objetivo
+* Objetivo:
+
 Conhecimento básico de programação
 
 
@@ -19,12 +22,15 @@ Conhecimento básico de programação
 **2) Loop e condição**
 
 * Problema:
+
 Escreva um programa que imprime na tela os números de 1 a 30 exceto os números múltiplos de 3.
 
 * Dificuldade:
+
 Muito Fácil
 
-* Objetivo
+* Objetivo:
+
 Conhecimento básico de programação
 
 ***
@@ -33,12 +39,15 @@ Conhecimento básico de programação
 **3) Loop e condição**
 
 * Problema:
+
 Escreva um programa que imprime a tabuada dos números de 3 a 5
 
 * Dificuldade:
+
 Muito Fácil
 
-* Objetivo
+* Objetivo:
+
 Conhecimento básico de programação
 
 
@@ -48,18 +57,22 @@ Conhecimento básico de programação
 **4) Desenho da Árvore**
 
 * Problema:
+
 Escreva um programa que desenhe uma piraide de asteriscos (X). 
 A saida do seu programa deve seguir o padrao abaixo:
 
 ![](https://github.com/adrwtr/exercicios-dev/blob/main/resource/arvore%20x.png)
 
 * Dificuldade:
+
 Média
 
-* Objetivo
+* Objetivo:
+
 Lógica de programação
 Compreensão do problema e dissolução em partes menores
 
-* Dica
+* Dica:
+
 Necessário contar os espaços e como as estrelas crescem
 Necessário criar variável de controle

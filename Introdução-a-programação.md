@@ -51,12 +51,10 @@ Conhecimento básico de programação
 Escreva um programa que desenhe uma piraide de asteriscos (#). 
 A saida do seu programa deve seguir o padrao abaixo:
 
-
-   x
-  xxx 
- xxxxx 
-xxxxxxx 
-
+`   x 
+  xxx
+ xxxxx
+xxxxxxx`
 
 * Dificuldade:
 Média

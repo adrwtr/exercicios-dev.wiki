@@ -52,13 +52,10 @@ Escreva um programa que desenhe uma piraide de asteriscos (#).
 A saida do seu programa deve seguir o padrao abaixo:
 
 
-   @
-
-  @@@
-
- @@@@@
-
-@@@@@@@
+   @ 
+  @@@ 
+ @@@@@ 
+@@@@@@@ 
 
 
 * Dificuldade:

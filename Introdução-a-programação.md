@@ -45,16 +45,16 @@ Conhecimento básico de programação
 ***
 
 
-**3) Desenho da Árvore**
+**4) Desenho da Árvore**
 
 * Problema:
-Escreva um programa que desenhe uma piraide de asteriscos (*). 
+Escreva um programa que desenhe uma piraide de asteriscos (#). 
 A saida do seu programa deve seguir o padrao abaixo:
 
-`  *
-  ***
- *****
-*******`
+   @
+  @@@
+ @@@@@
+@@@@@@@
 
 * Dificuldade:
 Média
